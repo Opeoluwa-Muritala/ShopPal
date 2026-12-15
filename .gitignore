@@ -70,7 +70,6 @@ lerna-debug.log*
 # Test / Coverage outputs
 coverage/
 junit.xml
-config.bat
 
 # Local browser and generated artifacts
 .playwright-cli/
