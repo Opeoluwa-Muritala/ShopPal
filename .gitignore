@@ -44,8 +44,6 @@ out/
 next-env.d.ts
 
 # Environment Variables & Secrets
-.env
-.env.*
 !.env.example
 .env*.local
 !.env.example
@@ -73,7 +71,6 @@ lerna-debug.log*
 # Test / Coverage outputs
 coverage/
 junit.xml
-config.bat
 
 # Local browser and generated artifacts
 .playwright-cli/
